@@ -7,6 +7,7 @@ intro: "Here are some of my selected talks and presentations."
 order: 7
 ---
 
+<!--
 <section class="content-block">
 <h2>Upcoming Talks</h2>
 <ol class="publication-list talk-list">
@@ -23,9 +24,23 @@ order: 7
 </ol>
 </section>
 
+-->
+
 <section class="content-block">
 <h2>Invited Talks</h2>
+
 <ol class="publication-list talk-list">
+
+<li>
+<div class="talk-copy">
+<span class="talk-title">What the Assembly Graph Remembers: Graph-Based Methods to Reconstruct Microbial Genomes</span>
+<span class="publication-meta">Genome Informatics, Wellcome Genome Campus, Cambridge, UK, Dec 2026</span>
+</div>
+<a class="talk-slide-link" href="https://drive.google.com/file/d/1i9pnv_zxUq96UJc0zIb9nltWJPwJWJaZ/view?usp=sharing" target="_blank" rel="noreferrer" aria-label="What the Assembly Graph Remembers" title="View slides">
+<i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>
+</a>
+</li>
+
 <li>
 <div class="talk-copy">
 <span class="talk-title">Large-Scale Microbial Genomics Analysis with Setonix</span>
@@ -35,6 +50,7 @@ order: 7
 <i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>
 </a>
 </li>
+
 <li>
 <div class="talk-copy">
 <span class="talk-title">Solving Genomic Puzzles: Computational Methods for Metagenomic Binning</span>
