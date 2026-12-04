@@ -150,7 +150,12 @@ order: 2
 <div class="research-theme-content">
 <p>Complex biological datasets often need to be explored visually as well as computationally. I build interactive and browser-based tools for inspecting graph-based results, comparing outputs, and supporting visual interpretation of bioinformatics analyses.</p>
 <ul>
-<li><a href="https://github.com/metagentools/graphbin-viz" target="_blank" rel="noreferrer">GraphBin-Viz</a> provides interactive visual analytics for comparing metagenomic binning results on assembly graphs.</li>
+<li><a href="https://github.com/metagentools/graphbin-viz" target="_blank" rel="noreferrer">GraphBin-Viz</a> provides interactive visual analytics for comparing metagenomic binning results on assembly graphs.
+<figure class="research-theme-figure">
+<img src="../research-images/graphbin-viz-figure.png" alt="GraphBin-Viz interface showing an assembly graph coloured by bin assignment, refinement summaries, and interactive curation controls" loading="lazy" />
+<figcaption>GraphBin-Viz: interactive exploration and refinement of metagenomic binning results.</figcaption>
+</figure>
+</li>
 <li><a href="https://vini2.github.io/phagescale/" target="_blank" rel="noreferrer">PhageScale</a> allows the measurement of dimensions of bacteriophages (capsid size, tail length, etc.) from transmission electron microscopy (TEM) images.</li>
 </ul>
 </div>
